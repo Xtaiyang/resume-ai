@@ -1,0 +1,15 @@
+export { EditPanel } from './EditPanel';
+export { SidePanel } from './SidePanel';
+export { EditorHeader } from './EditorHeader';
+export { ResumeWorkbench } from './ResumeWorkbench';
+export { LeftSidebar } from './LeftSidebar';
+export { RightSidebar } from './RightSidebar';
+export { PreviewCanvas } from './PreviewCanvas';
+export { default as BasicPanel } from './basic/BasicPanel';
+export { default as ExperiencePanel } from './experience/ExperiencePanel';
+export { default as EducationPanel } from './education/EducationPanel';
+export { default as ProjectPanel } from './project/ProjectPanel';
+export { default as SkillsPanel } from './skills/SkillsPanel';
+export { default as CustomPanel } from './custom/CustomPanel';
+export { default as SelfEvaluationPanel } from './self-evaluation/SelfEvaluationPanel';
+export { default as CertificatesPanel } from './certificates/CertificatesPanel';
